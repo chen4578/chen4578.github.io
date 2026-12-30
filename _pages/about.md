@@ -3,13 +3,10 @@ layout: about
 title: about
 permalink: /
 
-profile:
-  align: right
-  image: jiali-chen-profile.jpg
-  image_circular: false # crops the image to make it circular
+profile: false
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # includes social icons at the bottom of the page
 
 announcements:
   enabled: false # includes a list of news items
@@ -31,44 +28,55 @@ latest_posts:
     padding-top: 0;
   }
 
-  .post {
+  .post > .post-header .post-title {
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  .intro-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 30%;
-    column-gap: 2rem;
+    gap: 2rem;
     align-items: start;
   }
 
-  .post > .post-header {
+  .intro-aside {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .intro-aside img {
+    display: block;
+    width: 100%;
+    border-radius: 0.5rem;
+  }
+
+  .intro-copy {
     grid-column: 1;
     grid-row: 1;
   }
 
-  .post > .post-header .post-title {
-    font-weight: 700;
+  .intro-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+    white-space: nowrap;
   }
 
-  .post > article {
-    display: contents;
-  }
-
-  .post > article > .profile {
-    grid-column: 2;
-    grid-row: 1;
-    float: none;
-    width: auto;
+  .intro-social a {
+    font-size: 1.25rem;
     margin: 0;
   }
 
-  .post > article > .clearfix {
-    grid-column: 1;
-    grid-row: 2;
+  .research-section {
+    margin-top: 2.5rem;
   }
 
-  .post > article > .social {
-    grid-column: 2;
-    grid-row: 2;
-    margin-top: 1rem;
-    text-align: center;
+  .research-subtitle {
+    margin-top: -0.75rem;
+    margin-bottom: 2rem;
   }
 
   .research-item {
@@ -103,33 +111,23 @@ latest_posts:
   }
 
   @media (max-width: 768px) {
-    .post {
+    .intro-layout {
       grid-template-columns: 1fr;
     }
 
-    .post > .post-header,
-    .post > article > .profile,
-    .post > article > .social,
-    .post > article > .clearfix {
+    .intro-aside,
+    .intro-copy {
       grid-column: 1;
     }
 
-    .post > .post-header {
+    .intro-aside {
       grid-row: 1;
-    }
-
-    .post > article > .profile {
-      grid-row: 2;
       justify-self: center;
       max-width: 320px;
     }
 
-    .post > article > .social {
-      grid-row: 3;
-    }
-
-    .post > article > .clearfix {
-      grid-row: 4;
+    .intro-copy {
+      grid-row: 2;
     }
 
     .research-item {
@@ -145,18 +143,31 @@ latest_posts:
   }
 </style>
 
-I am a fourth-year Electrical Engineering student with a minor in Data Science Engineering at UCLA, in the [Trustworthy Autonomous Mobility Systems (TAMS) Lab](https://chentangmark.github.io/lab/) under [Chen Tang](https://chentangmark.github.io/). At TAMS Lab, I have the honor of working on autonomous navigation and legged loco-manipulation. I was also a researcher at the [Mobility Lab](https://mobility-lab.seas.ucla.edu/) at UCLA, contributing to the nuReasoning, a large-scale dataset and benchmark for long-tail autonomous driving.
+<div class="intro-layout">
+  <aside class="intro-aside">
+    <img src="{{ '/assets/img/jiali-chen-profile.jpg' | relative_url }}" alt="Portrait of Jiali Chen">
+    <div class="intro-social">
+      <a href="mailto:{{ site.data.socials.email }}" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="{{ site.data.socials.custom_social.url }}" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </aside>
+  <div class="intro-copy">
+    <p>I am a fourth-year Electrical Engineering student with a minor in Data Science Engineering at UCLA, in the <a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a> under <a href="https://chentangmark.github.io/">Chen Tang</a>. At TAMS Lab, I have the honor of working on autonomous navigation and legged loco-manipulation. I was also a researcher at the <a href="https://mobility-lab.seas.ucla.edu/">Mobility Lab</a> at UCLA, contributing to the nuReasoning, a large-scale dataset and benchmark for long-tail autonomous driving.</p>
+    <p>My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to develop safe, robust, and adaptable embodied systems that act reliably in complex, dynamic physical environments.</p>
+  </div>
+</div>
 
-My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to develop safe, robust, and adaptable embodied systems that act reliably in complex, dynamic physical environments.
-
-## Research
+<section class="research-section">
+<h2>Research</h2>
+<p class="research-subtitle"><a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a></p>
 
 <div class="research-item">
   <div class="research-media">
     <img src="{{ '/assets/img/research-reach-manipulation.gif' | relative_url }}" alt="Simulated quadruped robot reaching toward a ball with a mounted arm">
   </div>
   <div class="research-description">
-    <h3>Simulated Quadruped Mobile </h3>
+    <h3>Quadruped Loco-Manipulation</h3>
     <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with objects. These experiments explore robust loco-manipulation in both simulated and constrained, real-world environments.</p>
   </div>
 </div>
@@ -180,3 +191,5 @@ My research interests span robotic locomotion and manipulation, autonomous navig
     <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with a box on an elevated platform. This work explores robust loco-manipulation in constrained, real-world environments.</p>
   </div>
 </div>
+
+</section>
