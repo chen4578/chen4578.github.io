@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title description">
+  <title id="title">Research media placeholder</title>
+  <desc id="description">Placeholder for a research photo or GIF</desc>
+  <rect width="800" height="450" fill="#e9ecef"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#adb5bd" stroke-width="4" stroke-dasharray="12 12"/>
+  <text x="400" y="215" fill="#6c757d" font-family="Arial, sans-serif" font-size="30" text-anchor="middle">Replace with a photo or GIF</text>
+  <text x="400" y="255" fill="#6c757d" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">research-placeholder.svg</text>
+</svg>
