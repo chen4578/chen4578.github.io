@@ -74,7 +74,7 @@ latest_posts:
 
   .research-section {
     margin-top: 0;
-    padding-top: 2.5rem;
+    padding-top: 0.0rem;
   }
 
   .research-heading {
@@ -185,14 +185,14 @@ latest_posts:
     <img src="{{ '/assets/img/research-reach-manipulation.gif' | relative_url }}" alt="Simulated quadruped robot reaching toward a ball with a mounted arm">
   </div>
   <div class="research-description">
-    <h3>Quadruped Loco-Manipulation</h3>
+    <h3>Quadruped Mobile Manipulation</h3>
     <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with objects. These experiments explore robust loco-manipulation in both simulated and constrained, real-world environments.</p>
   </div>
 </div>
 
 <div class="research-item">
   <div class="research-media">
-    <img src="{{ '/assets/img/research-obstacle-navigation.gif' | relative_url }}" alt="Quadruped robot navigating around cardboard box obstacles">
+    <img src="{{ '/assets/img/research-obstacle-navigation-cropped.gif' | relative_url }}" alt="Quadruped robot navigating around cardboard box obstacles">
   </div>
   <div class="research-description">
     <h3>Quadruped Autonomous Obstacle Avoidance and Navigation</h3>
