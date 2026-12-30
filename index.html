@@ -4,7 +4,7 @@
   }
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://chen4578.github.io/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> </head> <body class=" "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm sticky-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">about <span class="sr-only">(current)</span> </a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> Jiali Chen </h1> <p class="desc"></p> </header> <article> <div class="profile float-right"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/jiali-chen-profile-480.webp 480w,/assets/img/jiali-chen-profile-800.webp 800w,/assets/img/jiali-chen-profile-1400.webp 1400w," type="image/webp" sizes="(min-width: 930px) 270.0px, (min-width: 576px) 30vw, 95vw"> <img src="/assets/img/jiali-chen-profile.jpg?v=392c6d4db05923620e35decb0700cf20" class="img-fluid z-depth-1 rounded" width="100%" height="auto" alt="jiali-chen-profile.jpg" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </source></picture> </figure> </div> <div class="clearfix"> <style>
+  </script> </head> <body class=" "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm sticky-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">about <span class="sr-only">(current)</span> </a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> Jiali Chen </h1> <p class="desc"></p> </header> <article> <div class="clearfix"> <style>
   body > header {
     display: none;
   }
@@ -13,44 +13,55 @@
     padding-top: 0;
   }
 
-  .post {
+  .post > .post-header .post-title {
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  .intro-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 30%;
-    column-gap: 2rem;
+    gap: 2rem;
     align-items: start;
   }
 
-  .post > .post-header {
+  .intro-aside {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .intro-aside img {
+    display: block;
+    width: 100%;
+    border-radius: 0.5rem;
+  }
+
+  .intro-copy {
     grid-column: 1;
     grid-row: 1;
   }
 
-  .post > .post-header .post-title {
-    font-weight: 700;
+  .intro-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+    white-space: nowrap;
   }
 
-  .post > article {
-    display: contents;
-  }
-
-  .post > article > .profile {
-    grid-column: 2;
-    grid-row: 1;
-    float: none;
-    width: auto;
+  .intro-social a {
+    font-size: 1.25rem;
     margin: 0;
   }
 
-  .post > article > .clearfix {
-    grid-column: 1;
-    grid-row: 2;
+  .research-section {
+    margin-top: 2.5rem;
   }
 
-  .post > article > .social {
-    grid-column: 2;
-    grid-row: 2;
-    margin-top: 1rem;
-    text-align: center;
+  .research-subtitle {
+    margin-top: -0.75rem;
+    margin-bottom: 2rem;
   }
 
   .research-item {
@@ -85,33 +96,23 @@
   }
 
   @media (max-width: 768px) {
-    .post {
+    .intro-layout {
       grid-template-columns: 1fr;
     }
 
-    .post > .post-header,
-    .post > article > .profile,
-    .post > article > .social,
-    .post > article > .clearfix {
+    .intro-aside,
+    .intro-copy {
       grid-column: 1;
     }
 
-    .post > .post-header {
+    .intro-aside {
       grid-row: 1;
-    }
-
-    .post > article > .profile {
-      grid-row: 2;
       justify-self: center;
       max-width: 320px;
     }
 
-    .post > article > .social {
-      grid-row: 3;
-    }
-
-    .post > article > .clearfix {
-      grid-row: 4;
+    .intro-copy {
+      grid-row: 2;
     }
 
     .research-item {
@@ -125,7 +126,7 @@
       width: 100%;
     }
   }
-</style> <p>I am a fourth-year Electrical Engineering student with a minor in Data Science Engineering at UCLA, in the <a href="https://chentangmark.github.io/lab/" rel="external nofollow noopener" target="_blank">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a> under <a href="https://chentangmark.github.io/" rel="external nofollow noopener" target="_blank">Chen Tang</a>. At TAMS Lab, I have the honor of working on autonomous navigation and legged loco-manipulation. I was also a researcher at the <a href="https://mobility-lab.seas.ucla.edu/" rel="external nofollow noopener" target="_blank">Mobility Lab</a> at UCLA, contributing to the nuReasoning, a large-scale dataset and benchmark for long-tail autonomous driving.</p> <p>My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to develop safe, robust, and adaptable embodied systems that act reliably in complex, dynamic physical environments.</p> <h2 id="research">Research</h2> <div class="research-item"> <div class="research-media"> <img src="/assets/img/research-reach-manipulation.gif" alt="Simulated quadruped robot reaching toward a ball with a mounted arm"> </div> <div class="research-description"> <h3>Simulated Quadruped Mobile </h3> <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with objects. These experiments explore robust loco-manipulation in both simulated and constrained, real-world environments.</p> </div> </div> <div class="research-item"> <div class="research-media"> <img src="/assets/img/research-obstacle-navigation.gif" alt="Quadruped robot navigating around cardboard box obstacles"> </div> <div class="research-description"> <h3>Quadruped Autonomous Obstacle Avoidance and Navigation</h3> <p>A quadruped robot moves through an indoor obstacle course formed by cardboard boxes, demonstrating legged locomotion and navigation around changing obstacles.</p> </div> </div> <div class="research-item"> <div class="research-media"> <img src="/assets/img/research-arm-manipulation.gif" alt="Quadruped robot using a mounted arm to manipulate a box"> </div> <div class="research-description"> <h3>Robotic Arm Manipulation</h3> <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with a box on an elevated platform. This work explores robust loco-manipulation in constrained, real-world environments.</p> </div> </div> </div> <div class="social"> <div class="contact-icons"> <a href="mailto:jiachen4578@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://www.linkedin.com/in/jiali-url" title="Linkedin username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> <a href="https://github.com/chen4578" title="GitHub" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a> </div> <div class="contact-note"></div> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Jiali Chen. </div> </footer> <script>
+</style> <div class="intro-layout"> <aside class="intro-aside"> <img src="/assets/img/jiali-chen-profile.jpg" alt="Portrait of Jiali Chen"> <div class="intro-social"> <a href="mailto:jiachen4578@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://www.linkedin.com/in/jiali-url/" aria-label="LinkedIn" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> <a href="https://github.com/chen4578" aria-label="GitHub" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a> </div> </aside> <div class="intro-copy"> <p>I am a fourth-year Electrical Engineering student with a minor in Data Science Engineering at UCLA, in the <a href="https://chentangmark.github.io/lab/" rel="external nofollow noopener" target="_blank">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a> under <a href="https://chentangmark.github.io/" rel="external nofollow noopener" target="_blank">Chen Tang</a>. At TAMS Lab, I have the honor of working on autonomous navigation and legged loco-manipulation. I was also a researcher at the <a href="https://mobility-lab.seas.ucla.edu/" rel="external nofollow noopener" target="_blank">Mobility Lab</a> at UCLA, contributing to the nuReasoning, a large-scale dataset and benchmark for long-tail autonomous driving.</p> <p>My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to develop safe, robust, and adaptable embodied systems that act reliably in complex, dynamic physical environments.</p> </div> </div> <section class="research-section"> <h2>Research</h2> <p class="research-subtitle"><a href="https://chentangmark.github.io/lab/" rel="external nofollow noopener" target="_blank">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a></p> <div class="research-item"> <div class="research-media"> <img src="/assets/img/research-reach-manipulation.gif" alt="Simulated quadruped robot reaching toward a ball with a mounted arm"> </div> <div class="research-description"> <h3>Quadruped Loco-Manipulation</h3> <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with objects. These experiments explore robust loco-manipulation in both simulated and constrained, real-world environments.</p> </div> </div> <div class="research-item"> <div class="research-media"> <img src="/assets/img/research-obstacle-navigation.gif" alt="Quadruped robot navigating around cardboard box obstacles"> </div> <div class="research-description"> <h3>Quadruped Autonomous Obstacle Avoidance and Navigation</h3> <p>A quadruped robot moves through an indoor obstacle course formed by cardboard boxes, demonstrating legged locomotion and navigation around changing obstacles.</p> </div> </div> <div class="research-item"> <div class="research-media"> <img src="/assets/img/research-arm-manipulation.gif" alt="Quadruped robot using a mounted arm to manipulate a box"> </div> <div class="research-description"> <h3>Robotic Arm Manipulation</h3> <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with a box on an elevated platform. This work explores robust loco-manipulation in constrained, real-world environments.</p> </div> </div> </section> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Jiali Chen. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
