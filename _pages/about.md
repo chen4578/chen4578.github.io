@@ -86,11 +86,22 @@ My research interests span robotic locomotion and manipulation, autonomous navig
 
 <div class="research-item">
   <div class="research-media">
-    <img src="{{ '/assets/img/research-placeholder.svg' | relative_url }}" alt="Replace with a photo or GIF for this research project">
+    <img src="{{ '/assets/img/research-arm-manipulation.gif' | relative_url }}" alt="Quadruped robot using a mounted arm to manipulate a box">
   </div>
   <div class="research-description">
-    <h3>Research project title</h3>
-    <p>Replace this text with a short description of your research project, its goal, and your contribution.</p>
-    <p><strong>Lab:</strong> Add the lab, collaborators, or project link here.</p>
+    <h3>Legged Loco-Manipulation</h3>
+    <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with a box on an elevated platform. This work explores robust loco-manipulation in constrained, real-world environments.</p>
+    <p><strong>Lab:</strong> <a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a></p>
+  </div>
+</div>
+
+<div class="research-item">
+  <div class="research-media">
+    <img src="{{ '/assets/img/research-obstacle-navigation.gif' | relative_url }}" alt="Quadruped robot navigating around cardboard box obstacles">
+  </div>
+  <div class="research-description">
+    <h3>Quadruped Obstacle Navigation</h3>
+    <p>A quadruped robot moves through an indoor obstacle course formed by cardboard boxes, demonstrating legged locomotion and navigation around changing obstacles.</p>
+    <p><strong>Focus:</strong> Autonomous navigation, perception, and control</p>
   </div>
 </div>
