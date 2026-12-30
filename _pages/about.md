@@ -2,16 +2,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -46,6 +41,9 @@ latest_posts:
   .research-media {
     flex: 0 0 36%;
     max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
   }
 
   .research-media img {
@@ -87,10 +85,11 @@ My research interests span robotic locomotion and manipulation, autonomous navig
 <div class="research-item">
   <div class="research-media">
     <img src="{{ '/assets/img/research-arm-manipulation.gif' | relative_url }}" alt="Quadruped robot using a mounted arm to manipulate a box">
+    <img src="{{ '/assets/img/research-reach-manipulation.gif' | relative_url }}" alt="Simulated quadruped robot reaching toward a ball with a mounted arm">
   </div>
   <div class="research-description">
-    <h3>Legged Loco-Manipulation</h3>
-    <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with a box on an elevated platform. This work explores robust loco-manipulation in constrained, real-world environments.</p>
+    <h3>Simulated Quadruped Mobile </h3>
+    <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with objects. These experiments explore robust loco-manipulation in both simulated and constrained, real-world environments.</p>
     <p><strong>Lab:</strong> <a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a></p>
   </div>
 </div>
@@ -100,8 +99,19 @@ My research interests span robotic locomotion and manipulation, autonomous navig
     <img src="{{ '/assets/img/research-obstacle-navigation.gif' | relative_url }}" alt="Quadruped robot navigating around cardboard box obstacles">
   </div>
   <div class="research-description">
-    <h3>Quadruped Obstacle Navigation</h3>
+    <h3>Quadruped Autonomous Obstacle Avoidance and Navigation</h3>
     <p>A quadruped robot moves through an indoor obstacle course formed by cardboard boxes, demonstrating legged locomotion and navigation around changing obstacles.</p>
     <p><strong>Focus:</strong> Autonomous navigation, perception, and control</p>
+  </div>
+</div>
+
+<div class="research-item">
+  <div class="research-media">
+    <img src="{{ '/assets/img/research-arm-manipulation.gif' | relative_url }}" alt="Quadruped robot using a mounted arm to manipulate a box">
+  </div>
+  <div class="research-description">
+    <h3>Robotic Arm Manipulation</h3>
+    <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with a box on an elevated platform. This work explores robust loco-manipulation in constrained, real-world environments.</p>
+    <p><strong>Lab:</strong> <a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a></p>
   </div>
 </div>
