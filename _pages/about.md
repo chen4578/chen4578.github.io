@@ -43,7 +43,7 @@ latest_posts:
   .intro-aside {
     grid-column: 2;
     grid-row: 1;
-    margin-top: -3rem;
+    margin-top: -5rem;
   }
 
   .intro-aside img {
