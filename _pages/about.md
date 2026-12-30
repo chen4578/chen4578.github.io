@@ -69,10 +69,11 @@ latest_posts:
   .intro-social a {
     font-size: 2.0rem;
     margin: 0;
+    color: #000;
   }
 
   .research-section {
-    margin-top: 1.5rem;
+    margin-top: 0.5rem;
   }
 
   .research-subtitle {
