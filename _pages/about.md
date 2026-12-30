@@ -134,6 +134,14 @@ latest_posts:
 
   .research-description h3 {
     margin-top: 0;
+    color: #000;
+    font-size: 1.1rem;
+    line-height: 1.3;
+  }
+
+  .research-description h3 a {
+    color: #000;
+    text-decoration: none;
   }
 
   .research-links {
@@ -196,7 +204,6 @@ latest_posts:
 <div class="research-heading">
   <h2>Research</h2>
   <p class="research-subtitle"><a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a></p>
-  <p class="research-subtitle"><a href="https://mobility-lab.seas.ucla.edu/">Mobility Lab</a></p>
 </div>
 
 <div class="research-item">
@@ -238,6 +245,8 @@ latest_posts:
     <p>Integrating a GELLO leader arm with a PiPER robotic arm, adapting the existing teleoperation framework to support previously unsupported hardware. This involved establishing CAN communication, developing a ROS 2 architecture, and calibrating the leader and follower arms for synchronized motion. The system serves as a demonstration-collection platform for training and evaluating various manipulation policies, especially Vision-Language-Action (VLA) models.</p>
   </div>
 </div>
+
+<p class="research-subtitle"><a href="https://mobility-lab.seas.ucla.edu/">Mobility Lab</a></p>
 
 <div class="research-item">
   <div class="research-media">
