@@ -43,6 +43,7 @@ latest_posts:
   .intro-aside {
     grid-column: 2;
     grid-row: 1;
+    transform: translateY(-3rem);
   }
 
   .intro-aside img {
@@ -66,7 +67,7 @@ latest_posts:
   }
 
   .intro-social a {
-    font-size: 1.25rem;
+    font-size: 1.4rem;
     margin: 0;
   }
 
@@ -75,8 +76,9 @@ latest_posts:
   }
 
   .research-subtitle {
-    margin-top: -0.75rem;
+    margin-top: 0.25rem;
     margin-bottom: 2rem;
+    font-size: 1.1rem;
   }
 
   .research-item {
@@ -124,6 +126,7 @@ latest_posts:
       grid-row: 1;
       justify-self: center;
       max-width: 320px;
+      transform: none;
     }
 
     .intro-copy {
