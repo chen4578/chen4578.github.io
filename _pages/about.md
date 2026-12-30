@@ -117,12 +117,30 @@ latest_posts:
     border-radius: 0.5rem;
   }
 
+  .research-video {
+    width: 100%;
+  }
+
+  .research-video img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+  }
+
   .research-description {
     flex: 1;
   }
 
   .research-description h3 {
     margin-top: 0;
+  }
+
+  .research-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-bottom: 0;
   }
 
   @media (max-width: 768px) {
@@ -178,6 +196,7 @@ latest_posts:
 <div class="research-heading">
   <h2>Research</h2>
   <p class="research-subtitle"><a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a></p>
+  <p class="research-subtitle"><a href="https://mobility-lab.seas.ucla.edu/">Mobility Lab</a></p>
 </div>
 
 <div class="research-item">
@@ -185,8 +204,8 @@ latest_posts:
     <img src="{{ '/assets/img/research-reach-manipulation.gif' | relative_url }}" alt="Simulated quadruped robot reaching toward a ball with a mounted arm">
   </div>
   <div class="research-description">
-    <h3>Quadruped Mobile Manipulation</h3>
-    <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with objects. These experiments explore robust loco-manipulation in both simulated and constrained, real-world environments.</p>
+    <h3>Quadruped Loco-Manipulation</h3>
+    <p>Coordinating a quadruped base and mounted arm to reach toward and interact with objects. I investigated reinforcement techniques that leverage cooperative policies to extend the manipulation workspace beyond that of a stationary base in a simulated environment.</p>
   </div>
 </div>
 
@@ -195,8 +214,8 @@ latest_posts:
     <img src="{{ '/assets/img/research-obstacle-navigation-cropped.gif' | relative_url }}" alt="Quadruped robot navigating around cardboard box obstacles">
   </div>
   <div class="research-description">
-    <h3>Quadruped Autonomous Obstacle Avoidance and Navigation</h3>
-    <p>A quadruped robot moves through an indoor obstacle course formed by cardboard boxes, demonstrating legged locomotion and navigation around changing obstacles.</p>
+    <h3>Quadruped Autonomous Navigation</h3>
+    <p>Enabling a quadrupedal robot to localize itself within a pre-mapped environment, safely navigate toward a desired goal and pose, and avoid obstacles. I incorporated curvature-dependent velocity regulation, acceleration ramping, and path smoothing to achieve fluid locomotion. Even in confined spaces, the system achieves navigation of up to 0.6 m/s.</p>
   </div>
 </div>
 
@@ -206,7 +225,33 @@ latest_posts:
   </div>
   <div class="research-description">
     <h3>Robotic Arm Manipulation</h3>
-    <p>A mobile manipulator coordinates a quadruped base and mounted arm to reach toward and interact with a box on an elevated platform. This work explores robust loco-manipulation in constrained, real-world environments.</p>
+    <p>Bridging robotic perception and physical interaction. By interpreting visual and depth observations, the system identifies target objects, reconstructs their spatial geometry, generates feasible grasp poses, and executes planned arm trajectories, allowing for autonomous manipulation of objects in its surroundings.</p>
+  </div>
+</div>
+
+<div class="research-item">
+  <div class="research-media research-video">
+    <img src="{{ '/assets/img/research-lab-demonstration.gif' | relative_url }}" alt="Lab demonstration with robotic arms and a handheld controller">
+  </div>
+  <div class="research-description">
+    <h3>Robotic Arm Teleoperation</h3>
+    <p>Integrating a GELLO leader arm with a PiPER robotic arm, adapting the existing teleoperation framework to support previously unsupported hardware. This involved establishing CAN communication, developing a ROS 2 architecture, and calibrating the leader and follower arms for synchronized motion. The system serves as a demonstration-collection platform for training and evaluating various manipulation policies, especially Vision-Language-Action (VLA) models.</p>
+  </div>
+</div>
+
+<div class="research-item">
+  <div class="research-media">
+    <img src="{{ '/assets/img/nureasoning-overview.png' | relative_url }}" alt="Overview of the nuReasoning long-tail autonomous driving dataset and benchmark">
+  </div>
+  <div class="research-description">
+    <h3><a href="https://arxiv.org/abs/2605.31572">nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving</a></h3>
+    <p>A large-scale real-world dataset and benchmark for reasoning-centric autonomous driving, with long-tail driving clips and spatial, decision, and counterfactual reasoning annotations.</p>
+    <p class="research-links">
+      <a href="https://arxiv.org/abs/2605.31572">Paper</a>
+      <a href="https://nureasoning.github.io/">Project Page</a>
+      <a href="https://huggingface.co/datasets/nureasoning/nuReasoning">Dataset</a>
+      <a href="https://nuscenes.org/nureasoning">nuScenes</a>
+    </p>
   </div>
 </div>
 
