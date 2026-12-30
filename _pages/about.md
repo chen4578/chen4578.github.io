@@ -90,7 +90,7 @@ latest_posts:
   }
 
   .research-subtitle {
-    font-size: 1.1rem;
+    font-size: 1.5rem;
     line-height: 1.4;
   }
 
@@ -135,7 +135,7 @@ latest_posts:
   .research-description h3 {
     margin-top: 0;
     color: #000;
-    font-size: 1.1rem;
+    font-size: 1.5rem;
     line-height: 1.3;
   }
 
@@ -149,6 +149,14 @@ latest_posts:
     flex-wrap: wrap;
     gap: 0.5rem 1rem;
     margin-bottom: 0;
+  }
+
+  .projects-section {
+    margin-top: 3rem;
+  }
+
+  .projects-section h2 {
+    margin-bottom: 1rem;
   }
 
   @media (max-width: 768px) {
@@ -242,7 +250,7 @@ latest_posts:
   </div>
   <div class="research-description">
     <h3>Robotic Arm Teleoperation</h3>
-    <p>Integrating a GELLO leader arm with a PiPER robotic arm, adapting the existing teleoperation framework to support previously unsupported hardware. This involved establishing CAN communication, developing a ROS 2 architecture, and calibrating the leader and follower arms for synchronized motion. The system serves as a demonstration-collection platform for training and evaluating various manipulation policies, especially Vision-Language-Action (VLA) models.</p>
+    <p>Integrating a GELLO leader arm with a PiPER robotic arm to support previously unsupported hardware. This involved establishing CAN communication, developing a ROS 2 architecture, and calibrating the leader and follower arms for synchronized motion. The system serves as a demonstration-collection platform for training and evaluating various manipulation policies, especially Vision-Language-Action (VLA) models.</p>
   </div>
 </div>
 
@@ -254,7 +262,7 @@ latest_posts:
   </div>
   <div class="research-description">
     <h3><a href="https://arxiv.org/abs/2605.31572">nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving</a></h3>
-    <p>A large-scale real-world dataset and benchmark for reasoning-centric autonomous driving, with long-tail driving clips and spatial, decision, and counterfactual reasoning annotations.</p>
+    <p>A large-scale real-world dataset and benchmark for reasoning-centric autonomous driving, with  long-tail driving clips and spatial, decision, and counterfactual reasoning annotations.</p>
     <p class="research-links">
       <a href="https://arxiv.org/abs/2605.31572">Paper</a>
       <a href="https://nureasoning.github.io/">Project Page</a>
@@ -264,4 +272,9 @@ latest_posts:
   </div>
 </div>
 
+</section>
+
+<section class="projects-section">
+  <h2>Projects</h2>
+  <p>View my selected projects on the <a href="{{ '/projects/' | relative_url }}">projects page</a>.</p>
 </section>
