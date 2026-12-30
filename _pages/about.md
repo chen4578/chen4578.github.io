@@ -73,13 +73,25 @@ latest_posts:
   }
 
   .research-section {
-    margin-top: 0.5rem;
+    margin-top: 0;
+    padding-top: 2.5rem;
+  }
+
+  .research-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .research-heading h2,
+  .research-subtitle {
+    margin: 0;
   }
 
   .research-subtitle {
-    margin-top: 0.25rem;
-    margin-bottom: 2rem;
     font-size: 1.1rem;
+    line-height: 1.4;
   }
 
   .research-item {
@@ -90,8 +102,9 @@ latest_posts:
   }
 
   .research-media {
-    flex: 0 0 36%;
-    max-width: 320px;
+    flex: 0 0 320px;
+    width: 320px;
+    max-width: 100%;
     display: flex;
     flex-direction: column;
     gap: 1rem;
@@ -100,8 +113,7 @@ latest_posts:
   .research-media img {
     display: block;
     width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
+    height: auto;
     border-radius: 0.5rem;
   }
 
@@ -163,8 +175,10 @@ latest_posts:
 </div>
 
 <section class="research-section">
-<h2>Research</h2>
-<p class="research-subtitle"><a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a></p>
+<div class="research-heading">
+  <h2>Research</h2>
+  <p class="research-subtitle"><a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a></p>
+</div>
 
 <div class="research-item">
   <div class="research-media">
