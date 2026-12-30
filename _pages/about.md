@@ -35,10 +35,62 @@ latest_posts:
   body.fixed-top-nav {
     padding-top: 0;
   }
+
+  .research-item {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    margin: 2rem 0;
+  }
+
+  .research-media {
+    flex: 0 0 36%;
+    max-width: 320px;
+  }
+
+  .research-media img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 0.5rem;
+  }
+
+  .research-description {
+    flex: 1;
+  }
+
+  .research-description h3 {
+    margin-top: 0;
+  }
+
+  @media (max-width: 768px) {
+    .research-item {
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .research-media {
+      flex-basis: auto;
+      max-width: none;
+      width: 100%;
+    }
+  }
 </style>
 
 I am a fourth-year Electrical Engineering student with a minor in Data Science Engineering at UCLA, in the [Trustworthy Autonomous Mobility Systems (TAMS) Lab](https://chentangmark.github.io/lab/) under [Chen Tang](https://chentangmark.github.io/). At TAMS Lab, I have the honor of working on autonomous navigation and legged loco-manipulation. I was also a researcher at the [Mobility Lab](https://mobility-lab.seas.ucla.edu/) at UCLA, contributing to the nuReasoning, a large-scale dataset and benchmark for long-tail autonomous driving.
 
+My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to develop safe, robust, and adaptable embodied systems that act reliably in complex, dynamic physical environments.
+
 ## Research
 
-My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to develop safe, robust, and adaptable embodied systems that act reliably in complex, dynamic physical environments.
+<div class="research-item">
+  <div class="research-media">
+    <img src="{{ '/assets/img/research-placeholder.svg' | relative_url }}" alt="Replace with a photo or GIF for this research project">
+  </div>
+  <div class="research-description">
+    <h3>Research project title</h3>
+    <p>Replace this text with a short description of your research project, its goal, and your contribution.</p>
+    <p><strong>Lab:</strong> Add the lab, collaborators, or project link here.</p>
+  </div>
+</div>
