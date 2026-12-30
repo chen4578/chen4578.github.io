@@ -43,7 +43,7 @@ latest_posts:
   .intro-aside {
     grid-column: 2;
     grid-row: 1;
-    transform: translateY(-3rem);
+    margin-top: -3rem;
   }
 
   .intro-aside img {
@@ -139,7 +139,7 @@ latest_posts:
       grid-row: 1;
       justify-self: center;
       max-width: 320px;
-      transform: none;
+      margin-top: 0;
     }
 
     .intro-copy {
