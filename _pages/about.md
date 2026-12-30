@@ -159,6 +159,36 @@ latest_posts:
     margin-bottom: 1rem;
   }
 
+  .project-item {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    margin: 2rem 0;
+  }
+
+  .project-media {
+    flex: 0 0 320px;
+    width: 320px;
+    max-width: 100%;
+  }
+
+  .project-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+  }
+
+  .project-description {
+    flex: 1;
+  }
+
+  .project-description h3 {
+    margin-top: 0;
+    color: #000;
+    font-size: 1.1rem;
+  }
+
   @media (max-width: 768px) {
     .intro-layout {
       grid-template-columns: 1fr;
@@ -186,6 +216,17 @@ latest_posts:
     }
 
     .research-media {
+      flex-basis: auto;
+      max-width: none;
+      width: 100%;
+    }
+
+    .project-item {
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+  .project-media {
       flex-basis: auto;
       max-width: none;
       width: 100%;
@@ -276,5 +317,13 @@ latest_posts:
 
 <section class="projects-section">
   <h2>Projects</h2>
-  <p>View my selected projects on the <a href="{{ '/projects/' | relative_url }}">projects page</a>.</p>
+  <div class="project-item">
+    <div class="project-media">
+      <img src="{{ '/assets/img/x1-bruin-bear-obstacle-avoidance.gif' | relative_url }}" alt="X1 Bruin Bear straight-line obstacle avoidance demonstration">
+    </div>
+    <div class="project-description">
+      <h3>X1 Bruin Bear</h3>
+      <p>Simulating quadrupedal locomotion and sensor-based obstacle avoidance in MuJoCo. The robot uses distance measurements from three rangefinders to detect nearby obstacles, adjust its heading, and maneuver through confined spaces./p>
+    </div>
+  </div>
 </section>
