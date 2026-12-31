@@ -246,7 +246,7 @@ latest_posts:
   </aside>
   <div class="intro-copy">
     <p>I am a fourth-year Electrical Engineering student with a minor in Data Science Engineering at UCLA, in the <a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a> under <a href="https://chentangmark.github.io/">Chen Tang</a>. At TAMS Lab, I have the honor of working on autonomous navigation and legged loco-manipulation. I was also a researcher at the <a href="https://mobility-lab.seas.ucla.edu/">Mobility Lab</a> at UCLA, contributing to the nuReasoning, a large-scale dataset and benchmark for long-tail autonomous driving.</p>
-    <p>My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to develop safe, robust, and adaptable embodied systems that act reliably in complex, dynamic physical environments.</p>
+    <p>My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to engineer safe, robust, and adaptable embodied systems that act reliably in complex, dynamic physical environments.</p>
   </div>
 </div>
 
@@ -292,7 +292,7 @@ latest_posts:
   </div>
   <div class="research-description">
     <h3>Robotic Arm Teleoperation</h3>
-    <p>Integrating a GELLO leader arm with a PiPER robotic arm to support previously unsupported hardware. This involved establishing CAN communication, developing a ROS 2 architecture, and calibrating the leader and follower arms for synchronized motion. The system serves as a demonstration-collection platform for training and evaluating various manipulation policies, especially Vision-Language-Action (VLA) models.</p>
+    <p>Integrating a GELLO leader arm with a PiPER robotic arm to support previously unsupported hardware. This involved establishing CAN communication, implementing a ROS 2 architecture, and calibrating the leader and follower arms for synchronized motion. The system serves as a demonstration-collection platform for training and evaluating various manipulation policies, especially Vision-Language-Action (VLA) models.</p>
   </div>
 </div>
 
@@ -304,7 +304,7 @@ latest_posts:
   </div>
   <div class="research-description">
     <h3><a href="https://arxiv.org/abs/2605.31572">nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving</a></h3>
-    <p>A large-scale real-world dataset and benchmark for reasoning-centric autonomous driving, with  long-tail driving clips and spatial, decision, and counterfactual reasoning annotations.</p>
+    <p>A large-scale real-world dataset and benchmark for reasoning-centric autonomous driving, with long-tail driving clips and spatial, decision, and counterfactual reasoning annotations.</p>
     <p class="research-links">
       <a href="https://arxiv.org/abs/2605.31572">Paper</a>
       <a href="https://nureasoning.github.io/">Project Page</a>
@@ -324,8 +324,11 @@ latest_posts:
     </div>
     <div class="project-description">
       <h3>X1 Bruin Bear</h3>
-      <p>Simulating quadrupedal locomotion and sensor-based obstacle avoidance in MuJoCo. The robot uses distance measurements from three rangefinders to detect nearby obstacles, adjust its heading, and maneuver through confined spaces.</p>
-      <p><a href="https://github.com/UCLAX1/BruinBear" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.asmebruins.com/x1" target="_blank" rel="noopener noreferrer">Project page</a></p>
+      <p>Simulating quadrupedal locomotion and sensor-based obstacle avoidance in MuJoCo. The robot uses distance measurements from three rangefinders to detect nearby obstacles, adjust its heading, and maneuver through obstacle-filled environments.</p>
+      <p class="research-links">
+        <a href="https://github.com/UCLAX1/BruinBear" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.asmebruins.com/x1" target="_blank" rel="noopener noreferrer">Project page</a>
+      </p>
     </div>
   </div>
   <div class="project-item">
@@ -334,7 +337,7 @@ latest_posts:
     </div>
     <div class="project-description">
       <h3>Gesture-Controlled Robotic Arm</h3>
-      <p>A robotic claw detects and picks up a block from a tabletop workspace.</p>
+      <p>Exploring natural human-robot interaction through a simulated robotic arm. I contributed to creating a real-time hand tracking and gesture recognition pipeline that maps palm movements to robot movements and interprets a closed fist as a grasp command.</p>
     </div>
   </div>
   <div class="project-item">
@@ -342,8 +345,8 @@ latest_posts:
       <img src="{{ '/assets/img/robotic-arm-manipulation-demos.gif' | relative_url }}" alt="Robotic arm stacking cubes, assembling a nut, and opening a door">
     </div>
     <div class="project-description">
-      <h3>Robotic Arm Manipulation Tasks</h3>
-      <p>Demonstrations of robotic arm manipulation across cube stacking, nut assembly, and door opening tasks.</p>
+      <h3>PID-Based orbotic Manipuation</h3>
+      <p>Applying classical feedback control to robotic manipulation tasks. I developed a reusable PID controller for end-effector pose tracking and designed task-specific policies for block stacking, nut assembly, and door opening across randomized object configurations in simulation.</p>
     </div>
   </div>
   <div class="project-item">
@@ -351,8 +354,8 @@ latest_posts:
       <img src="{{ '/assets/img/calibration-demo.gif' | relative_url }}" alt="Robotic system calibration demonstration">
     </div>
     <div class="project-description">
-      <h3>Robotic System Calibration</h3>
-      <p>Calibration demonstration for the robotic system.</p>
+      <h3>Hand-Eye Calibration and Vision-Guided Manipulation</h3>
+      <p>Connecting camera-based perception with robotic manipulation. I established spatial correspondences between RGB-D observations and known gripper positions to estimate rigid transformations between camera and robot coordinate frames. The calibrated system localizes target objects in 3D space and performs autonomous grasping.</p>
     </div>
   </div>
 </section>
