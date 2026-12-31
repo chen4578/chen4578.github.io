@@ -57,6 +57,13 @@ latest_posts:
     grid-row: 1;
   }
 
+  @media (min-width: 769px) {
+    .post > .post-header .post-title,
+    .intro-copy {
+      transform: translateX(-1rem);
+    }
+  }
+
   .intro-social {
     display: flex;
     justify-content: center;
