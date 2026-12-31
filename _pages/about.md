@@ -327,7 +327,7 @@ latest_posts:
       <p>Simulating quadrupedal locomotion and sensor-based obstacle avoidance in MuJoCo. The robot uses distance measurements from three rangefinders to detect nearby obstacles, adjust its heading, and maneuver through obstacle-filled environments.</p>
       <p class="research-links">
         <a href="https://github.com/UCLAX1/BruinBear" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.asmebruins.com/x1" target="_blank" rel="noopener noreferrer">Project page</a>
+        <a href="https://www.asmebruins.com/x1" target="_blank" rel="noopener noreferrer">Project Page</a>
       </p>
     </div>
   </div>
@@ -345,7 +345,7 @@ latest_posts:
       <img src="{{ '/assets/img/robotic-arm-manipulation-demos.gif' | relative_url }}" alt="Robotic arm stacking cubes, assembling a nut, and opening a door">
     </div>
     <div class="project-description">
-      <h3>PID-Based orbotic Manipuation</h3>
+      <h3>PID-Based Robotic Manipuation</h3>
       <p>Applying classical feedback control to robotic manipulation tasks. I developed a reusable PID controller for end-effector pose tracking and designed task-specific policies for block stacking, nut assembly, and door opening across randomized object configurations in simulation.</p>
     </div>
   </div>
@@ -354,8 +354,8 @@ latest_posts:
       <img src="{{ '/assets/img/calibration-demo.gif' | relative_url }}" alt="Robotic system calibration demonstration">
     </div>
     <div class="project-description">
-      <h3>Hand-Eye Calibration and Vision-Guided Manipulation</h3>
-      <p>Connecting camera-based perception with robotic manipulation. I established spatial correspondences between RGB-D observations and known gripper positions to estimate rigid transformations between camera and robot coordinate frames. The calibrated system localizes target objects in 3D space and performs autonomous grasping.</p>
+      <h3>Vision-Guided Manipulation</h3>
+      <p>Connecting visual perception with robotic manipulation. I estimated rigid transformations between camera and robot coordinate frames using RGB-D observations and known gripper positions.The calibrated system localizes target objects in 3D space and performs autonomous grasping.</p>
     </div>
   </div>
 </section>
