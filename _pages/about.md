@@ -186,7 +186,8 @@ latest_posts:
   .project-description h3 {
     margin-top: 0;
     color: #000;
-    font-size: 1.1rem;
+    font-size: 1.5rem;
+    line-height: 1.3;
   }
 
   @media (max-width: 768px) {
@@ -322,9 +323,9 @@ latest_posts:
       <img src="{{ '/assets/img/x1-bruin-bear-obstacle-avoidance.gif' | relative_url }}" alt="X1 Bruin Bear straight-line obstacle avoidance demonstration">
     </div>
     <div class="project-description">
-      <h3><a href="https://github.com/UCLAX1/BruinBear" target="_blank" rel="noopener noreferrer">X1 Bruin Bear</a></h3>
+      <h3>X1 Bruin Bear</h3>
       <p>Simulating quadrupedal locomotion and sensor-based obstacle avoidance in MuJoCo. The robot uses distance measurements from three rangefinders to detect nearby obstacles, adjust its heading, and maneuver through confined spaces.</p>
-      <p><a href="https://github.com/UCLAX1/BruinBear" target="_blank" rel="noopener noreferrer">GitHub repository</a> · <a href="https://www.asmebruins.com/x1" target="_blank" rel="noopener noreferrer">ASME Bruins X1 project page</a></p>
+      <p><a href="https://github.com/UCLAX1/BruinBear" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.asmebruins.com/x1" target="_blank" rel="noopener noreferrer">Project page</a></p>
     </div>
   </div>
   <div class="project-item">
