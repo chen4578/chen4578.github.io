@@ -261,7 +261,7 @@ latest_posts:
   </div>
   <div class="research-description">
     <h3>Quadruped Loco-Manipulation</h3>
-    <p>Coordinating a quadruped base and mounted arm to reach toward and interact with objects. I investigated reinforcement techniques that leverage cooperative policies to extend the manipulation workspace beyond that of a stationary base in a simulated environment.</p>
+    <p>Coordinating a quadruped base and mounted arm to reach toward and interact with objects. I investigated reinforcement learning techniques that leverage cooperative policies to extend the manipulation workspace beyond that of a stationary base in a simulated environment.</p>
   </div>
 </div>
 
@@ -322,8 +322,36 @@ latest_posts:
       <img src="{{ '/assets/img/x1-bruin-bear-obstacle-avoidance.gif' | relative_url }}" alt="X1 Bruin Bear straight-line obstacle avoidance demonstration">
     </div>
     <div class="project-description">
-      <h3>X1 Bruin Bear</h3>
-      <p>Simulating quadrupedal locomotion and sensor-based obstacle avoidance in MuJoCo. The robot uses distance measurements from three rangefinders to detect nearby obstacles, adjust its heading, and maneuver through confined spaces./p>
+      <h3><a href="https://github.com/UCLAX1/BruinBear" target="_blank" rel="noopener noreferrer">X1 Bruin Bear</a></h3>
+      <p>Simulating quadrupedal locomotion and sensor-based obstacle avoidance in MuJoCo. The robot uses distance measurements from three rangefinders to detect nearby obstacles, adjust its heading, and maneuver through confined spaces.</p>
+      <p><a href="https://www.asmebruins.com/x1" target="_blank" rel="noopener noreferrer">ASME Bruins X1 project page</a></p>
+    </div>
+  </div>
+  <div class="project-item">
+    <div class="project-media">
+      <img src="{{ '/assets/img/robotic-claw-block-picking.gif' | relative_url }}" alt="Robotic claw picking up a block">
+    </div>
+    <div class="project-description">
+      <h3>Gesture-Controlled Robotic Arm</h3>
+      <p>A robotic claw detects and picks up a block from a tabletop workspace.</p>
+    </div>
+  </div>
+  <div class="project-item">
+    <div class="project-media">
+      <img src="{{ '/assets/img/robotic-arm-manipulation-demos.gif' | relative_url }}" alt="Robotic arm stacking cubes, assembling a nut, and opening a door">
+    </div>
+    <div class="project-description">
+      <h3>Robotic Arm Manipulation Tasks</h3>
+      <p>Demonstrations of robotic arm manipulation across cube stacking, nut assembly, and door opening tasks.</p>
+    </div>
+  </div>
+  <div class="project-item">
+    <div class="project-media">
+      <img src="{{ '/assets/img/calibration-demo.gif' | relative_url }}" alt="Robotic system calibration demonstration">
+    </div>
+    <div class="project-description">
+      <h3>Robotic System Calibration</h3>
+      <p>Calibration demonstration for the robotic system.</p>
     </div>
   </div>
 </section>
