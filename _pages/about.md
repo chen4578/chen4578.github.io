@@ -324,7 +324,7 @@ latest_posts:
     <div class="project-description">
       <h3><a href="https://github.com/UCLAX1/BruinBear" target="_blank" rel="noopener noreferrer">X1 Bruin Bear</a></h3>
       <p>Simulating quadrupedal locomotion and sensor-based obstacle avoidance in MuJoCo. The robot uses distance measurements from three rangefinders to detect nearby obstacles, adjust its heading, and maneuver through confined spaces.</p>
-      <p><a href="https://www.asmebruins.com/x1" target="_blank" rel="noopener noreferrer">ASME Bruins X1 project page</a></p>
+      <p><a href="https://github.com/UCLAX1/BruinBear" target="_blank" rel="noopener noreferrer">GitHub repository</a> · <a href="https://www.asmebruins.com/x1" target="_blank" rel="noopener noreferrer">ASME Bruins X1 project page</a></p>
     </div>
   </div>
   <div class="project-item">
