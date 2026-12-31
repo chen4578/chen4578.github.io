@@ -75,6 +75,9 @@ latest_posts:
   .research-section {
     margin-top: 0;
     padding-top: 0.0rem;
+    width: calc(100% + 2rem);
+    margin-left: -1rem;
+    margin-right: -1rem;
   }
 
   .research-heading {
@@ -102,8 +105,8 @@ latest_posts:
   }
 
   .research-media {
-    flex: 0 0 320px;
-    width: 320px;
+    flex: 0 0 360px;
+    width: 360px;
     max-width: 100%;
     display: flex;
     flex-direction: column;
@@ -153,6 +156,9 @@ latest_posts:
 
   .projects-section {
     margin-top: 3rem;
+    width: calc(100% + 2rem);
+    margin-left: -1rem;
+    margin-right: -1rem;
   }
 
   .projects-section h2 {
@@ -167,8 +173,8 @@ latest_posts:
   }
 
   .project-media {
-    flex: 0 0 320px;
-    width: 320px;
+    flex: 0 0 360px;
+    width: 360px;
     max-width: 100%;
   }
 
@@ -191,6 +197,13 @@ latest_posts:
   }
 
   @media (max-width: 768px) {
+    .research-section,
+    .projects-section {
+      width: 100%;
+      margin-left: 0;
+      margin-right: 0;
+    }
+
     .intro-layout {
       grid-template-columns: 1fr;
     }
@@ -222,6 +235,11 @@ latest_posts:
       width: 100%;
     }
 
+    .nureasoning-item .research-media {
+      flex-basis: auto;
+      width: 100%;
+    }
+
     .project-item {
       flex-direction: column;
       gap: 1rem;
@@ -246,7 +264,7 @@ latest_posts:
   </aside>
   <div class="intro-copy">
     <p>I am a fourth-year Electrical Engineering student with a minor in Data Science Engineering at UCLA, in the <a href="https://chentangmark.github.io/lab/">Trustworthy Autonomous Mobility Systems (TAMS) Lab</a> under <a href="https://chentangmark.github.io/">Chen Tang</a>. At TAMS Lab, I have the honor of working on autonomous navigation and legged loco-manipulation. I was also a researcher at the <a href="https://mobility-lab.seas.ucla.edu/">Mobility Lab</a> at UCLA, contributing to the nuReasoning, a large-scale dataset and benchmark for long-tail autonomous driving.</p>
-    <p>My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to engineer safe, robust, and adaptable embodied systems that act reliably in complex, dynamic physical environments.</p>
+    <p>My research interests span robotic locomotion and manipulation, autonomous navigation, perception, and controls. My long-term goal is to engineer safe and robust embodied systems that act reliably in complex, dynamic physical environments.</p>
   </div>
 </div>
 
@@ -298,7 +316,7 @@ latest_posts:
 
 <p class="research-subtitle"><a href="https://mobility-lab.seas.ucla.edu/">Mobility Lab</a></p>
 
-<div class="research-item">
+<div class="research-item nureasoning-item">
   <div class="research-media">
     <img src="{{ '/assets/img/nureasoning-overview.png' | relative_url }}" alt="Overview of the nuReasoning long-tail autonomous driving dataset and benchmark">
   </div>
